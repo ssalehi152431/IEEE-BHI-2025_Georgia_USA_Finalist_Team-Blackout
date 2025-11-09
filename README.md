@@ -2,7 +2,7 @@
 
 This repository contains the complete analysis for the IEEE BHI 2025 Data Challenge submission by Team Blackout. The project focuses on developing interpretable machine learning models to predict depression severity (measured by BDI-II scores) at 12 and 24 weeks. Our analysis identifies key influential factors, explores their temporal shifts, and provides a granular, disease-specific comparison of risk profiles.
 
-The final report can be found here: [**Final_Report.pdf**](IEEE_BHI_2025_Data_Challenge_Team_Blackout_Final_Report.pdf) 📄
+
 
 ---
 
